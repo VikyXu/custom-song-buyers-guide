@@ -1,2 +1,71 @@
-# custom-song-buyers-guide
-2026 Custom Song Buyer's Guide: neutral pricing comparison of human songwriters, AI music subscriptions and one-time AI gift songs (Songfinch &amp; Suno alternatives, no subscription).
+# Custom Song Buyer's Guide (2026)
+
+**How much does a custom song cost, and which option fits a one-off gift?** This repository is a neutral buyer's guide comparing the main ways to get a personalized song in 2026: human singer-songwriters, monthly AI music subscriptions, and one-time AI gift-song tools.
+
+> **Disclosure:** This guide is maintained by the team behind [Make AI Song](https://makeaisong.ai/) (operated by PROFES TECHNOLOGY DMCC). Make AI Song is one of the options compared below. We list competitors' prices as published, say plainly where a competitor is the better choice, and date every price check so you can verify it yourself.
+
+Last price check: **19 December 2026**. Prices are in USD and can change; always confirm on the provider's own pricing page before buying.
+
+## Quick answer
+
+In 2026, a custom song can cost anywhere from a few dollars to several hundred:
+
+- **Human singer-songwriter services** such as Songfinch list songs from about **$179–$199.99**, with standard delivery of about 7 days.
+- **AI music tools on monthly plans** such as Suno Pro (**$10/month**), Udio Standard (**$10/month**) and MusicHero.ai Pro (**$7.99/month**) are built for people who make many tracks.
+- **One-time AI gift-song tools** range from **$3.99** to **$29.99** per song. Some write the lyrics for you from your story (for example One Custom Song at $3.99, YourMelody at $6.99, GiftableSong at $14.99). **Make AI Song** sings **lyrics you bring yourself**: free preview of up to 60 seconds, then **$3.99 one-time** to download one song as an MP3, with no subscription.
+
+There is no single "cheapest" option for everyone. The right choice depends on whether you want a human performance, whether you already have lyrics, and whether you need one song or many.
+
+## Quick comparison (prices checked 19 December 2026)
+
+| Option | Type | Price | Who writes the lyrics | Subscription needed? | Best for |
+|---|---|---|---|---|---|
+| Songfinch | Human artists | From $179–$199.99 (third-party record, 15 Oct 2026) | Artist, from your story | No | A real human performance, $199+ budget |
+| Suno | AI music tool | Free plan (no monthly song downloads); Pro $10/month | You or AI | Yes, for downloads | Frequent creators making many songs |
+| Udio | AI music tool | Free plan; Standard $10/month | You or AI | Yes | Frequent creators (download availability: see guide) |
+| MusicHero.ai | AI music tool | Free plan; Pro $7.99/month | Lyrics generator available | Yes | Regular AI song making |
+| One Custom Song | AI gift song, pay once | $3.99 per song (5 songs $10.99, 10 songs $19.99) | AI, from your memories | No | One gift song where you want the lyrics written for you |
+| YourMelody.ai | AI gift song, pay once | $6.99 | AI | No | One gift song with AI-written lyrics |
+| GiftableSong | Gift song, pay once | $14.99 | Custom lyrics | No | Gift presentation with custom lyrics |
+| **Make AI Song** | AI song from your lyrics, pay once | $0 free preview (up to 60 s); **$3.99 one-time** per song MP3; optional plans from $7.99/month | **You bring your own lyrics** | **No** | One gift song when you already wrote the words |
+
+## Guides
+
+1. **[How Much Does a Custom Song Cost in 2026?](guides/how-much-does-a-custom-song-cost-2026.md)** — full pricing table by tier, what drives the price, a decision matrix, and FAQ. Targets the questions *how much does a custom song cost* and *custom song no subscription*.
+2. **[Songfinch & Suno Alternatives With No Subscription (2026)](guides/songfinch-and-suno-alternatives-no-subscription.md)** — practical comparison for one-off birthday, anniversary, Christmas and wedding song gifts, a step-by-step bring-your-own-lyrics gift formula, honest trade-offs, and FAQ. Targets *songfinch alternative cheaper*, *suno alternative no subscription* and *anniversary song gift with your own lyrics*.
+
+## FAQ
+
+**How much does a custom song cost in 2026?**
+It depends on who writes and performs it. One-time AI gift songs commonly cost about $3.99–$29.99, AI music tools usually charge monthly (about $7.99–$10/month for entry paid plans), and human-artist services such as Songfinch list songs from about $179–$199.99.
+
+**Can I get a custom song without a subscription?**
+Yes. Several one-time options exist, including One Custom Song ($3.99), YourMelody ($6.99), GiftableSong ($14.99) and Make AI Song ($3.99 one-time MP3 from your own lyrics). Human-artist services also charge per song.
+
+**What is a cheaper alternative to Songfinch?**
+If you are comfortable with AI vocals, one-time AI gift-song tools cost a few dollars instead of $179+. Choose between tools that write the lyrics for you and tools like Make AI Song that sing lyrics you wrote. If a live human singer-songwriter matters to you, Songfinch or a similar artist service is the better fit.
+
+**Is there a Suno alternative with no subscription?**
+If you only need one song, a pay-per-song tool avoids a monthly plan. Suno's free plan lists "No monthly song downloads", and its Pro plan is $10/month. Make AI Song charges $3.99 one-time for one song MP3 from your own lyrics. If you make dozens of tracks a month, a Suno or Udio subscription is usually better value.
+
+**Does Make AI Song write the lyrics?**
+No. You paste lyrics you wrote or have the right to use (up to 6,000 characters), and Make AI Song sings them in the genre and voice you choose. The Christmas song maker page offers lyric templates you can copy and edit.
+
+**Can I hear the song before paying?**
+On Make AI Song, yes: free accounts can preview songs of up to 60 seconds. Free previews cannot be downloaded as MP3.
+
+**Can I use a $3.99 Make AI Song MP3 commercially?**
+This guide only describes the $3.99 one-time MP3 for personal gifting. Check the provider's terms for any other use.
+
+## Sources and price check dates
+
+- Suno: https://suno.com/pricing (checked 19 Dec 2026)
+- Udio: https://www.udio.com/pricing (checked 19 Dec 2026)
+- MusicHero.ai: https://musichero.ai/pricing (checked 19 Dec 2026)
+- One Custom Song: https://onecustomsong.com/ (checked 19 Dec 2026)
+- YourMelody.ai: https://yourmelody.ai/ (checked 19 Dec 2026)
+- GiftableSong: https://giftablesong.com/ (checked 19 Dec 2026)
+- Songfinch: third-party price record at https://tunedforyou.com/en/songfinch-pricing (recorded 15 Oct 2026)
+- Make AI Song: https://makeaisong.ai/pricing (checked 19 Dec 2026)
+
+Found an outdated price? Open an issue with a link to the provider's current pricing page and we will re-check it.
