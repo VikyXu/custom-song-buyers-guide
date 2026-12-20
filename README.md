@@ -33,6 +33,10 @@ There is no single "cheapest" option for everyone. The right choice depends on w
 
 1. **[How Much Does a Custom Song Cost in 2026?](guides/how-much-does-a-custom-song-cost-2026.md)** — full pricing table by tier, what drives the price, a decision matrix, and FAQ. Targets the questions *how much does a custom song cost* and *custom song no subscription*.
 2. **[Songfinch & Suno Alternatives With No Subscription (2026)](guides/songfinch-and-suno-alternatives-no-subscription.md)** — practical comparison for one-off birthday, anniversary, Christmas and wedding song gifts, a step-by-step bring-your-own-lyrics gift formula, honest trade-offs, and FAQ. Targets *songfinch alternative cheaper*, *suno alternative no subscription* and *anniversary song gift with your own lyrics*.
+3. **[Make AI Song: How to Turn One Sentence Into a Custom Song (2026 Guide & Comparison)](guides/make-ai-song-guide-2026.md)** — step-by-step from one sentence to short lyrics, product controls, a worked lyrics example, Make AI Song vs Suno vs Udio vs Songfinch, free vs paid, and FAQ. Targets *make ai song*.
+4. **[How to Make an AI Song From Your Own Lyrics (Step-by-Step Guide)](guides/make-ai-song-from-lyrics.md)** — preparing and structuring your own lyrics, choosing genre, mood and voice, previewing, downloading the MP3, and FAQ. Targets *make ai song from lyrics* and *lyrics to song AI*.
+5. **[Custom Christmas Song Gift With No Subscription: A Last-Minute Gift Guide](guides/custom-christmas-song-gift-no-subscription.md)** — a digital, nothing-to-ship Christmas song gift from your own lyrics, gift ideas by recipient, cost comparison, and FAQ. Targets *custom christmas song gift no subscription*.
+6. **[Make AI Song vs Suno vs Udio: Subscription vs $3.99 One-Time Buyout (2026)](guides/make-ai-song-vs-suno-udio-pricing.md)** — subscription vs one-time pricing, plan-by-plan details with check dates and sources, who each tool fits, and FAQ. Targets *make ai song vs suno* and *suno vs udio pricing*.
 
 ## FAQ
 
