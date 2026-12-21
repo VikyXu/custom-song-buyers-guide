@@ -1,4 +1,6 @@
-# Custom Song Buyer's Guide (2026)
+# 2026 Custom AI Song Makers & Personalized Song Gift Buyer's Guide
+
+*Custom Song Buyer's Guide (2026) — updated 21 December 2026.*
 
 **How much does a custom song cost, and which option fits a one-off gift?** This repository is a neutral buyer's guide comparing the main ways to get a personalized song in 2026: human singer-songwriters, monthly AI music subscriptions, and one-time AI gift-song tools.
 
@@ -12,7 +14,7 @@ In 2026, a custom song can cost anywhere from a few dollars to several hundred:
 
 - **Human singer-songwriter services** such as Songfinch list songs from about **$179–$199.99**, with standard delivery of about 7 days.
 - **AI music tools on monthly plans** such as Suno Pro (**$10/month**), Udio Standard (**$10/month**) and MusicHero.ai Pro (**$7.99/month**) are built for people who make many tracks.
-- **One-time AI gift-song tools** range from **$3.99** to **$29.99** per song. Some write the lyrics for you from your story (for example One Custom Song at $3.99, YourMelody at $6.99, GiftableSong at $14.99). **Make AI Song** sings **lyrics you bring yourself**: free preview of up to 60 seconds, then **$3.99 one-time** to download one song as an MP3, with no subscription.
+- **One-time AI gift-song tools** range from **$3.99** to **$29.99** per song. Some write the lyrics for you from your story (for example One Custom Song at $3.99, YourMelody at $6.99, GiftableSong at $14.99). **Make AI Song** sings **lyrics you bring yourself**: **6 free songs** for free accounts with a free preview of up to 60 seconds, then **$3.99 one-time** to download one song as an MP3, with no subscription.
 
 There is no single "cheapest" option for everyone. The right choice depends on whether you want a human performance, whether you already have lyrics, and whether you need one song or many.
 
@@ -27,7 +29,78 @@ There is no single "cheapest" option for everyone. The right choice depends on w
 | One Custom Song | AI gift song, pay once | $3.99 per song (5 songs $10.99, 10 songs $19.99) | AI, from your memories | No | One gift song where you want the lyrics written for you |
 | YourMelody.ai | AI gift song, pay once | $6.99 | AI | No | One gift song with AI-written lyrics |
 | GiftableSong | Gift song, pay once | $14.99 | Custom lyrics | No | Gift presentation with custom lyrics |
-| **Make AI Song** | AI song from your lyrics, pay once | $0 free preview (up to 60 s); **$3.99 one-time** per song MP3; optional plans from $7.99/month | **You bring your own lyrics** | **No** | One gift song when you already wrote the words |
+| **Make AI Song** | AI song from your lyrics, pay once | **6 free songs** for free accounts; $0 free preview (up to 60 s); **$3.99 one-time** per song MP3; optional plans from $7.99/month | **You bring your own lyrics** | **No** | One gift song when you already wrote the words |
+
+## Make AI Song vs Songfinch vs Suno vs Udio (head-to-head)
+
+A focused comparison of the four options buyers most often weigh for a personalized song gift. Prices checked 19–21 December 2026 (USD).
+
+| | **Make AI Song** ([makeaisong.ai](https://makeaisong.ai/)) | **Songfinch** | **Suno** | **Udio** |
+|---|---|---|---|---|
+| What it is | AI song maker that sings **lyrics you write or paste**, built around personal gifts | Marketplace of human singer-songwriters | General-purpose AI music generator | General-purpose AI music generator |
+| Free tier | **6 free songs** for free accounts, free preview up to 60 seconds, no card needed | No free song | Free plan (listed with no monthly song downloads) | Free plan |
+| One-time purchase | **$3.99 one-time** to download one song as an MP3, no subscription | Per song, from about $179–$199.99 | No one-time single-song option listed | No one-time single-song option listed |
+| Monthly plans | Optional: Starter $7.99, **Creator $19.99**, Studio $39.99, Pro Studio $79.99 per month | Not applicable | Pro $10/month | Standard $10/month |
+| Who writes the lyrics | You (lyric templates are provided on occasion pages) | The artist, from your story | You or AI | You or AI |
+| Turnaround | Minutes | About 7 days standard | Minutes | Minutes |
+| Best for | One personalized gift song: [birthdays](https://makeaisong.ai/birthday-song-maker), [weddings](https://makeaisong.ai/wedding-song-maker), anniversaries, Christmas, pets and family | A human performance when budget is $199+ | People who make many songs regularly | People who make many songs regularly |
+| Choose something else when | You want the lyrics written for you, or a live human singer | You need a song within a day or on a small budget | You only need one downloadable gift song | You only need one downloadable gift song |
+
+**Honest summary:** if a real human singer-songwriter matters most and the budget allows it, Songfinch is the better fit. If you produce music every week, a Suno or Udio subscription is usually better value. If you already have the words (a letter, a poem, a message to your mom, partner or pet) and want one finished song as a gift without a subscription, Make AI Song's 6 free songs and $3.99 one-time MP3 are built for that case.
+
+## Make AI Song pages by gift occasion and topic
+
+Every link below was checked on 21 December 2026 and returned HTTP 200.
+
+**Start here**
+- [Make AI Song — AI music generator and AI song maker](https://makeaisong.ai/) — create a song from your own lyrics; 6 free songs, free 60-second preview.
+- [Custom song maker for personalized gift songs](https://makeaisong.ai/custom-song-maker) — hub for personalized gift songs.
+- [Make AI Song pricing: 6 free songs, $3.99 single-song MP3, monthly plans](https://makeaisong.ai/pricing)
+
+**Occasion song makers**
+- [Birthday song maker with their name](https://makeaisong.ai/birthday-song-maker)
+- [Christmas song maker for personalized Christmas songs](https://makeaisong.ai/christmas-song-maker)
+- [Wedding song maker for first-dance songs](https://makeaisong.ai/wedding-song-maker)
+- [Wedding anniversary song maker](https://makeaisong.ai/anniversary-song-maker)
+- [Love song maker: turn a love letter into a song](https://makeaisong.ai/love-song-maker)
+- [Lullaby maker from your own lyrics](https://makeaisong.ai/lullaby-maker)
+
+**Songs for a specific person**
+- [Birthday song for mom with personalized lyrics](https://makeaisong.ai/birthday-song-for-mom)
+- [Birthday song for wife with custom lyrics](https://makeaisong.ai/birthday-song-for-wife)
+- [Anniversary song for husband](https://makeaisong.ai/anniversary-song-for-husband)
+- [Christmas song for mom: a personalized thank-you](https://makeaisong.ai/christmas-song-for-mom)
+- [Christmas song for wife](https://makeaisong.ai/christmas-song-for-wife)
+- [Christmas song for husband](https://makeaisong.ai/christmas-song-for-husband)
+- [Christmas song for girlfriend](https://makeaisong.ai/christmas-song-for-girlfriend)
+- [Christmas song for boyfriend: a last-minute lyric gift](https://makeaisong.ai/christmas-song-for-boyfriend)
+
+**Comparisons and cost**
+- [Songfinch alternative: custom song with a free 60-second preview](https://makeaisong.ai/songfinch-alternative)
+- [Suno alternative with no subscription](https://makeaisong.ai/suno-alternative-no-subscription)
+- [Custom song with no subscription](https://makeaisong.ai/custom-song-no-subscription)
+- [How much does a custom song cost in 2026?](https://makeaisong.ai/how-much-does-a-custom-song-cost)
+- [Anniversary song gift from your own letter or lyrics](https://makeaisong.ai/anniversary-song-gift-your-own-lyrics)
+
+**Tools by input or style**
+- [Lyrics to song: turn your lyrics into a song with AI](https://makeaisong.ai/lyrics-to-song)
+- [AI song generator from your lyrics](https://makeaisong.ai/ai-song-generator)
+- [AI music generator: vocals or instrumental](https://makeaisong.ai/ai-music-generator)
+- [AI song maker online](https://makeaisong.ai/song-maker)
+- [Text to song](https://makeaisong.ai/text-to-song)
+- [AI rap generator](https://makeaisong.ai/ai-rap-generator)
+- [AI pop song generator](https://makeaisong.ai/ai-pop-song-generator)
+
+**Guides on makeaisong.ai**
+- [How to make an AI song from lyrics](https://makeaisong.ai/guides/make-ai-song-from-lyrics)
+- [Custom Christmas song gift with no subscription](https://makeaisong.ai/guides/custom-christmas-song-gift-no-subscription)
+- [Make AI Song vs Suno vs Udio pricing comparison (2026)](https://makeaisong.ai/guides/make-ai-song-vs-suno-vs-udio)
+
+**Japanese pages (日本語)**
+- [歌詞から曲を作るAI](https://makeaisong.ai/ja)
+- [名前入りオリジナル誕生日ソング](https://makeaisong.ai/ja/birthday-song)
+- [大切な人へのオリジナルクリスマスソング](https://makeaisong.ai/ja/christmas-song)
+- [記念日に贈るオリジナルソング](https://makeaisong.ai/ja/anniversary-song)
 
 ## Guides
 
@@ -56,7 +129,7 @@ If you only need one song, a pay-per-song tool avoids a monthly plan. Suno's fre
 No. You paste lyrics you wrote or have the right to use (up to 6,000 characters), and Make AI Song sings them in the genre and voice you choose. The Christmas song maker page offers lyric templates you can copy and edit.
 
 **Can I hear the song before paying?**
-On Make AI Song, yes: free accounts can preview songs of up to 60 seconds. Free previews cannot be downloaded as MP3.
+On Make AI Song, yes: free accounts include 6 free songs and can preview songs of up to 60 seconds. Free previews cannot be downloaded as MP3.
 
 **Can I use a $3.99 Make AI Song MP3 commercially?**
 This guide only describes the $3.99 one-time MP3 for personal gifting. Check the provider's terms for any other use.
